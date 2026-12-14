@@ -1,134 +1,269 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site do Demandante | Conecta IFSP Guarulhos</title>
+<meta name="description" content="Site do Demandante">
+<link rel="canonical" href="https://extencom.gru.br">
+<meta name="theme-color" content="#1d3524">
+<script src="js/tema.js"></script>
 
-  <title>Conecta IFSP Guarulhos | Projeto de extensão</title>
-  <meta name="description" content="Projeto de extensão da Engenharia da Computação do IFSP Guarulhos que escuta a comunidade, identifica demandas e desenvolve ações para atendê-las.">
-  <link rel="canonical" href="https://g03.extencom.gru.br/">
-  <meta name="theme-color" content="#d5efca">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Site do Demandante | Conecta IFSP Guarulhos">
+<meta property="og:description" content="Site do Demandante">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Entrada do IFSP Campus Guarulhos">
+<meta name="twitter:card" content="summary_large_image">
 
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://g03.extencom.gru.br/">
-  <meta property="og:title" content="Conecta IFSP Guarulhos">
-  <meta property="og:description" content="Projeto de extensão da Engenharia da Computação do IFSP Guarulhos que escuta a comunidade, identifica demandas e desenvolve ações para atendê-las.">
-  <meta property="og:image" content="https://g03.extencom.gru.br/img/compartilhar.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Entrada do IFSP Campus Guarulhos">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
-  <link rel="preload" href="fontes/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/estilo.css?v=3">
-
-  <script src="js/site.js?v=3" defer></script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Project",
-    "name": "Conecta IFSP Guarulhos",
-    "url": "https://g03.extencom.gru.br/",
-    "description": "Projeto de extensão da Engenharia da Computação do IFSP Guarulhos que escuta a comunidade, identifica demandas e desenvolve ações para atendê-las.",
-    "parentOrganization": {
-      "@type": "CollegeOrUniversity",
-      "name": "IFSP Campus Guarulhos",
-      "url": "https://gru.ifsp.edu.br/"
-    }
-  }
-  </script>
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/acoes.css">
 </head>
 <body>
-  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="topo">
-    <a class="marca" href="#inicio">Grupo 03</a>
-    <nav aria-label="Principal">
-      <a href="#integrantes">Integrantes</a>
-      <a href="#demandante">Demandante</a>
-      <a href="acoes.html" class="botao-extensao">Ações de Extensão</a>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="index.html">Página do Demandante</a>
+  <nav aria-label="Principal">
+    <a href="https://extencom.gru.br" aria-current="page">Extensão</a>
+    <a href="index.html#demandante">Demandante</a>
+  </nav>
+  <button class="tema-botao" type="button" aria-label="Ativar modo claro" title="Ativar modo claro">
+    <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+    <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+  </button>
+</header>
 
-    </nav>
-  </header>
+<main id="conteudo">
 
-  <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="titulo-projeto">
-      <div class="ondas" aria-hidden="true"></div>
-      <div class="hero-texto">
-        <h1 id="titulo-projeto"><span>Conecta</span> <span>IFSP</span> <span>Guarulhos</span></h1>
-        <p class="subtitulo">Aproximação Comunitária, Captação e Atendimento de Demandas Extensionistas</p>
-        <p class="chamada">Quando a engenharia escuta a sociedade, o conhecimento se transforma em solução.</p>
-        <a class="botao" href="#demandante">Conhecer o demandante</a>
-      </div>
-      <div class="hero-foto">
-        <img src="img/campus.webp" srcset="img/campus-640.webp 640w, img/campus.webp 1337w" sizes="(max-width: 800px) 82vw, 52vw" width="1337" height="891" fetchpriority="high" alt="Entrada do IFSP Campus Guarulhos, com portal em arco e placa do Instituto Federal">
-      </div>
-    </section>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="eyebrow">Conecta IFSP Guarulhos</p>
+    <h1>Demandas de Extensão</h1>
+    <ul aria-label="Ações do grupo">
+      <li><a href="#demandante">Demandas</a></li>
+    </ul>
+    <svg class="arcos" viewBox="0 0 400 300" aria-hidden="true">
+      <path stroke-width="10" d="M40 300V180a160 160 0 0 1 320 0v120"/>
+      <path stroke-width="8" d="M75 300V184a125 125 0 0 1 250 0v116"/>
+      <path stroke-width="6" d="M104 300V188a96 96 0 0 1 192 0v112"/>
+      <path stroke-width="4.5" d="M128 300V191a72 72 0 0 1 144 0v109"/>
+      <path stroke-width="3.5" d="M147 300V193a53 53 0 0 1 106 0v107"/>
+    </svg>
+  </div>
+</section>
 
-    <section class="integrantes" id="integrantes" aria-labelledby="titulo-integrantes">
-      <h2 id="titulo-integrantes">Integrantes</h2>
-      <ul aria-labelledby="titulo-integrantes">
-        <li>
-          <div class="retrato" data-iniciais="GR">
-            <img src="img/foto-gustavo.webp" width="600" height="1350" loading="lazy" alt="Foto de Gustavo">
-          </div>
-          <h3>Gustavo Ribeiro Correa</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-        <li>
-          <div class="retrato" data-iniciais="KL">
-            <img src="img/foto-kaique.webp" width="600" height="1350" loading="lazy" alt="Foto de Kaique">
-          </div>
-          <h3>Kaique Lodi Mignanelli</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-        <li>
-          <div class="retrato" data-iniciais="MN">
-            <img src="img/foto-micaelly.webp" width="600" height="1350" loading="lazy" alt="Foto de Micaelly">
-          </div>
-          <h3>Micaelly Pereira Nerys</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-        <li>
-          <div class="retrato" data-iniciais="MC">
-            <img src="img/foto-marcello.webp" width="600" height="1350" loading="lazy" alt="Foto de Marcello">
-          </div>
-          <h3>Marcello Pilegi Costa</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-        <li>
-          <div class="retrato" data-iniciais="PA">
-            <img src="img/foto-pedro-andrade.webp" width="600" height="1350" loading="lazy" alt="Foto de Pedro Andrade">
-          </div>
-          <h3>Pedro Henrique Andrade Oliveira</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-        <li>
-          <div class="retrato" data-iniciais="IV">
-            <img src="img/foto-pedro-passos.webp" width="600" height="800" loading="lazy" alt="Foto de Pedro Passos">
-          </div>
-          <h3>Pedro Henrique Medeiros dos Passos</h3>
-          <p class="ingresso">Ingresso 2025</p>
-        </li>
-      </ul>
-    </section>
+<section class="acao" id="demandante">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Aplicação Web (Vitrine Digital) e Automação de Atendimento (WhatsApp Bot)</p>
+      <h2> Loja Japonesa (produtos infantis e enxovais)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>A instituição parceira opera no comércio varejista especializado no segmento infantil, oferecendo enxovais completos</p></div></li>
+        <li><div><h3>Desafio</h3><p> A loja utiliza o ERP proprietário local ADCOM para gestão de estoque e frente de caixa. O atendimento online enfrenta gargalos diários por dúvidas repetitivas sobre itens essenciais e localização.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>A demanda consiste no desenvolvimento de uma vitrine virtual responsiva desacoplada do ERP, permitindo aos clientes consultar o catálogo por categoria antes da compra. Cada produto contará com acionamento dinâmico para WhatsApp, onde um bot responderá dúvidas frequentes e direcionará o cliente de forma assistida para a unidade física mais próxima.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-    <section class="demandante" id="demandante" aria-labelledby="titulo-demandante">
-      <div class="portal">
-        <p class="rotulo">Demandante</p>
-        <h2 id="titulo-demandante">IFSP Guarulhos</h2>
-        <p class="resumo">O projeto fortalece a relação entre o campus e a comunidade: divulga a instituição, escuta a sociedade, identifica demandas e desenvolve ações extensionistas para atendê-las.</p>
-        <a class="botao" href="https://gru.ifsp.edu.br/" target="_blank" rel="noopener">Visitar site do demandante</a>
-      </div>
-    </section>
-  </main>
+<section class="acao alt" id="apresentacao">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Aplicação Web Mobile-First com Integração a API de Mensageria</p>
+      <h2> Casa Damitto (Fermentação Natural)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>Microprodutor regional focado em panificação artesanal e produtos de fermentação natural sob encomenda prévia.</p></div></li>
+        <li><div><h3>Desafio</h3><p> A atividade exige produção programada para evitar desperdício de insumos nobres. </p></div></li>
+        <li><div><h3>Solução proposta</h3><p>A solução consiste em um catálogo digital interativo mobile-first onde os clientes visualizam os pães disponíveis, 
+          selecionam a data da fornada pretendida e têm o valor total calculado automaticamente. Ao confirmar, o pedido formatado é transmitido diretamente ao 
+          WhatsApp do produtor para combinarem entrega e pagamento (Pix/dinheiro na retirada), viabilizando a transição digital autônoma do pequeno produtor.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-  <footer class="rodape">
-    <p>Projeto de curricularização da extensão</p>
-    <p>Engenharia da Computação, IFSP Campus Guarulhos</p>
-  </footer>
+<section class="acao" id="demandante">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Plataforma Web de Catálogo e Gestão de Encomendas.</p>
+      <h2>Confeitaria Raquel Ferraz (produção autônoma)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>Empreendimento residencial autônomo focado na confecção artesanal de bolos por quilo, bolos de pote e biscoitos/sequilhos.</p></div></li>
+        <li><div><h3>Desafio</h3><p>  Como a empreendedora trabalha de forma autônoma
+        sem ponto de venda comercial aberto ao público, enfrenta dificuldades na divulgação organizada do
+        cardápio e no tempo gasto detalhando combinações de recheios e tamanhos por mensagem.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>O sistema
+          proposto consistirá em um catálogo online interativo com montador de encomendas (combinação de massa, recheio e peso) e facilitador de pagamento via Pix, 
+          gerando a ordem de pedido pronta para confirmação via WhatsApp.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<section class="acao alt" id="apresentacao">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Vitrine Virtual de Produtos Sazonais e Agendamento de Entrega.</p>
+      <h2>Floricultura Uehara (flores e arranjos sazonais)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>Estabelecimento comercial focado em arranjos
+          florais, buquês de noiva, cestas de café da manhã, flores ornamentais e decoração para eventos.</p></div></li>
+        <li><div><h3>Desafio</h3><p> Por atuar com produtos altamente perecíveis e de picos
+          sazonais (Dia das Mães, Dia dos Namorados e eventos), o comércio necessita de um canal digital
+          centralizado para exibição dos modelos de arranjos atualizados. </p></div></li>
+        <li><div><h3>Solução proposta</h3><p>O sistema será uma vitrine digital interativa
+          permitindo a pré-seleção dos arranjos, agendamento da data de retirada/entrega e disparo direto do pedido
+          estruturado para o atendimento via WhatsApp.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<section class="acao" id="demandante">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Banco de Dados para Organização de Registros Clínicos / Hospitalares </p>
+      <h2>Departamento Médico da UBA (saúde / gestão hospitalar)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>Unidade de atendimento médico-hospitalar voltada à prestação de serviços de saúde e acompanhamento clínico de pacientes atendidos 
+          na instituição. </p></div></li>
+        <li><div><h3>Desafio</h3><p>  A instituição enfrenta dificuldades na estruturação e consulta sistematizada do histórico de patologias diagnosticadas e atendidas 
+          no ambiente hospitalar. </p></div></li>
+        <li><div><h3>Solução proposta</h3><p>A demanda consiste no desenvolvimento de um banco de dados relacional para registro, categorização e organização das doenças 
+          atendidas no hospital, permitindo consultas ágeis, geração de relatórios epidemiológicos internos e maior confiabilidade no controle das informações médicas. </p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="acao alt" id="apresentacao">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Aplicação Web Educacional</p>
+      <h2>Escola Estadual (educação e ensino fundamental)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p> Instituição pública de ensino básico dedicada à formação escolar regular, atendendo estudantes do Ensino Fundamental I.</p></div></li>
+        <li><div><h3>Desafio</h3><p> Há necessidade de recursos digitais interativos e acessíveis que apoiem o processo de ensino-aprendizagem de Matemática nos anos 
+          iniciais.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>A solução proposta consiste no desenvolvimento de um site educativo de Matemática direcionado a alunos do Ensino Fundamental I, 
+          com interface lúdica, intuitiva e responsiva, reunindo atividades práticas e conteúdos de reforço escolar para auxiliar docentes e estudantes. </p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="acao" id="demandante">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Banco de Dados Corporativo e Gestão de Informações </p>
+      <h2>Amorim Comunicação Visual (serviços gráficos e comunicação)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p>Empresa atuante no setor de comunicação visual, produção gráfica, sinalização, impressão e identidade visual personalizada para clientes 
+          comerciais e institucionais.  </p></div></li>
+        <li><div><h3>Desafio</h3><p>A empresa necessita centralizar e padronizar o armazenamento de seus dados operacionais, cadastros e registros de serviços.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>A demanda consiste no desenvolvimento de um banco de dados estruturado para organização e gerenciamento das informações da empresa 
+          de comunicação visual, garantindo integridade dos dados, facilidade de busca e suporte à rotina administrativa.  </p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<section class="acao alt" id="apresentacao">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Banco de Dados de Controle Fiscal e Aplicação Mobile de Orçamentos/Recibos </p>
+      <h2>SóMotores (gestão fiscal e orçamentária)</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p> Empresa do segmento automotivo/mecânico voltada a serviços especializados em motores e manutenção, atendendo clientes mediante emissão 
+          de orçamentos, recibos e notas fiscais. </p></div></li>
+        <li><div><h3>Desafio</h3><p> O empreendimento enfrenta dificuldades na organização manual e dispersa de documentos fiscais e comprovantes por cliente, além da 
+          necessidade de agilidade na emissão de documentos na oficina.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>Como demanda prioritária, propõe-se o desenvolvimento de um banco de dados para registro, indexação e consulta de todos os 
+          recibos e notas fiscais emitidas, segmentados por cliente. Como demanda complementar, propõe-se uma aplicação mobile que permita emitir recibos e orçamentos 
+          diretamente pelo celular, integrando o atendimento ao controle administrativo.  </p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="acao" id="demandante">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Automatização com Bots</p>
+      <h2>Automatização de Atendimento de Clínica Odontológica</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p> A clínica opera atualmente com o whatsapp, então as próprias funcionárias cuidam da 
+          agenda, do registro de cada cliente (separados por prontuário) e marcação de consultas. </p></div></li>
+        <li><div><h3>Desafio</h3><p> O desafio é apresentar meios de automatizar processos e facilitar o registro e consulta de dados dos pacientes.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>Uma das formas é com agentes de ia, capazes de lidar com tarefas específicas e complexas ao mesclar ia 
+          (gemini, chatgpt, claude, etc...) com outras plataformas utilizadas (whatsapp, agenda) e com um banco de dados próprio. </p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="acao alt" id="apresentacao">
+  <div class="wrap">
+    <div class="rot">
+      <p class="eyebrow">Aplicação Web </p>
+      <h2>Site para Catálogo de Peças e Varejo</h2>
+    </div>
+    <div class="corpo">
+      <ol class="passos" aria-label="Como a rota foi construída">
+        <li><div><h3>Descrição</h3><p> Empreendedora focada no varejo de prata 925, com intenções de expandir para sites e entregas.</p></div></li>
+        <li><div><h3>Desafio</h3><p> O desafio é a montagem de um site que possibilite catalogar o inventário de peças, contando com informações como estoque, preço, 
+          descrição e opções de compra.</p></div></li>
+        <li><div><h3>Solução proposta</h3><p>O site tem como objetivo facilitar a comunicação entre o cliente e o produto, além de agilizar e facilitar os processos 
+          de vendas, de modo que o produto possa ser comprado no site.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Projeto de curricularização da extensão</strong>
+    <span>Engenharia da Computação, IFSP Campus Guarulhos</span>
+  </div>
+</footer>
+
 </body>
 </html>
